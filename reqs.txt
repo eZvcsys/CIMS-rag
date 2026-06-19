@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+langchain-chroma
+chromadb
+pypdf
+python-docx
+langchain-ollama

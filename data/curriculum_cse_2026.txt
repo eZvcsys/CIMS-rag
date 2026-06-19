@@ -1,0 +1,33 @@
+Bachelor of Technology
+Computer Science and Engineering
+
+Academic Year: 2026-2027
+
+Semester 1
+
+CS101 Programming Fundamentals - 4 Credits
+MA101 Engineering Mathematics - 4 Credits
+PH101 Engineering Physics - 3 Credits
+HS101 Communication Skills - 2 Credits
+
+Semester 2
+
+CS102 Data Structures - 4 Credits
+MA102 Discrete Mathematics - 4 Credits
+EC101 Digital Logic Design - 3 Credits
+
+Semester 5
+
+CS501 Artificial Intelligence - 4 Credits
+CS502 Database Management Systems - 4 Credits
+CS503 Operating Systems - 4 Credits
+
+Total Credits Required for Graduation: 160
+
+Electives:
+Machine Learning
+Cloud Computing
+Cyber Security
+Data Analytics
+
+Effective From: June 2026
